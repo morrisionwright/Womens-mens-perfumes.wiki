@@ -1,5 +1,7 @@
 The quintessential and fascinating smell of perfumes can affect all the races on earth. One of the most popular and adopted ways to rejuvenate is to wear your signature scent. Fragrances are admired and liked due to soft tones and long lasting aromas. Men and Women both can buy their specific fragrances. Women’s fragrances must have milder effect to ionize her lure and exquisiteness, while men’s fragrance must have a ravishing smell. Here from this article, you can read the tips to select the [Best Perfumes for Mens](http://www.giftexpress.com/category/men-s-fragrances-30.php) and women.
 
+![](http://www.giftexpress.com/app/webroot/offers/authentic-perfume-seller/images/banner.jpg)
+
 **Selecting Men’s Fragrances**
 
 For men’s perfume, you must avoid the fruity and flowery feminine smell, instead you must select the fragrance having solid base notes of vanilla, rosewoods and sandalwood mix, the woody orientation can give it a masculine touch. As another option you can select the base notes of a mix of capsicum, nutmeg, tobacco, pepper, tonka bean here as a middle note you can search for a touch of cedar and Vetiver. These notes can result into a perfect masculine fragrance. For top notes a splash of lemon, neroli, bergamot, lemon, coriander can give an earthy, evoking and dark masculine aroma.
