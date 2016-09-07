@@ -12,5 +12,6 @@ The top, middle and base note selection can give you a perfect fragrance accordi
 
 You can give a try to celebratory perfumes as well. Celebrity launched and allured perfumes like Jennifer Lopez, Britney Spear, Elizabeth Taylor and many more are around us which can give you a luxurious and flaunting touch. They can be one of the best perfumes for women.
 
-About the author:
+**About the author:**
+
 Written by Morrision Wright this article describes the women's fragrances and men fragrances as well, you can wearing perfumes in your everyday life. A trendy desire to reflect your style and status can be attained by wearing your favourite fragrance and perfumes. For more information of all types of women fragrances visit [cheap women's fragrances](http://www.giftexpress.com/category/women-s-fragrances-31.php)
